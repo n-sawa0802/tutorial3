@@ -15,6 +15,7 @@
     "@astrojs/preact": "^6.1.6",
     "@astrojs/rss": "^4.0.20",
     "astro": "^7.4.14",
+    "astro-relative-links": "^0.4.2",
     "preact": "^11.2.0"
   }
 }
